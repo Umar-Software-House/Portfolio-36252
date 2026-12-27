@@ -1,844 +1,260 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Muhammad Umar | Python AI & Automation Engineer</title>
-    <meta name="description" content="Muhammad Umar - Python AI & Automation Engineer specializing in workflow automation, AI systems, and n8n integrations.">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a0a0f">
+    <title>Muhammad Umar Malik | Python, AI &amp; Automation Engineer</title>
+    <meta name="description" content="Muhammad Umar Malik is a freelance Python, AI and automation engineer in Pakistan. Explore his projects in workflow automation, data collection and AI tools.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
     <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
 </head>
-<body>
-    <!-- Cursor Glow Effect -->
-    <div class="cursor-glow" id="cursorGlow"></div>
-
-    <!-- Particle Background -->
-    <canvas id="particleCanvas"></canvas>
-
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">
-                <span class="logo-bracket">&lt;</span>MU<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
-            </a>
-            <div class="nav-links" id="navLinks">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#testimonials" class="nav-link">Testimonials</a>
-                <a href="#contact" class="nav-link">Contact</a>
+<body id="home">
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="mail" viewBox="0 0 24 24">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+            <path d="m3 6 9 7 9-7"/>
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
+        <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+        <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+        <symbol id="pin" viewBox="0 0 24 24">
+            <path d="M20 10c0 5.6-8 12-8 12S4 15.6 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>
+        </symbol>
+        <symbol id="github" viewBox="0 0 24 24">
+            <path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.74-1.56-2.58-.3-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.21-1.5 3.19-1.19 3.19-1.19.63 1.6.23 2.78.11 3.07.75.81 1.2 1.84 1.2 3.11 0 4.45-2.72 5.43-5.31 5.72.42.36.79 1.07.79 2.16v3.17c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/>
+        </symbol>
+        <symbol id="linkedin" viewBox="0 0 24 24">
+            <path fill="currentColor" stroke="none" d="M4.2 1.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM2 8.5h4.4V22H2zm7.2 0h4.2v1.85h.06C14.04 9.24 15.47 8.1 17.6 8.1c4.44 0 5.25 2.86 5.25 6.59V22h-4.4v-6.47c0-1.54-.03-3.52-2.19-3.52-2.2 0-2.54 1.68-2.54 3.41V22H9.2Z"/>
+        </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+        <div class="wrap header-inner">
+            <a class="logo" href="#home" aria-label="Muhammad Umar Malik home">&lt;<span>MU</span>/&gt;</a>
+            <nav aria-label="Main">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="socials">
+                <a href="https://github.com/Umar-Software-House" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a>
+                <a href="https://www.linkedin.com/in/muhammadmalikumar" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg></a>
             </div>
-            <div class="nav-actions">
-                <a href="https://www.linkedin.com/in/muhammadmalikumar" target="_blank" class="nav-social" title="LinkedIn">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-                    <span></span><span></span><span></span>
+        </div>
+    </header>
+    <main id="main" class="wrap">
+        <div class="hero">
+            <div class="intro">
+                <p class="status">
+                    <span>Available for projects</span>
+                    <span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Pakistan</span>
+                </p>
+                <h1>Muhammad <span>Umar</span> Malik</h1>
+                <p class="role">Python, AI &amp; Automation Engineer</p>
+                <p class="intro-text">I build tools that take repetitive tasks off your hands, from tracking new leads to turning raw data into reports.</p>
+                <div class="actions">
+                    <a class="button primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+                    <a class="button" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
+                </div>
+            </div>
+            <div class="portrait">
+                <img src="Profile.png" width="663" height="848" alt="Muhammad Umar Malik" fetchpriority="high">
+            </div>
+        </div>
+
+        <section id="about" aria-labelledby="about-heading">
+            <div id="experience">
+                <h2 id="about-heading">About</h2>
+                <p>I started learning Python in 2022 and began freelancing the following year. Today I connect business apps, build APIs and turn manual processes into automated workflows.</p>
+                <details id="testimonials">
+                    <summary>Client feedback <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                    <div class="quotes" aria-live="polite">
+                        <figure>
+                            <blockquote>“His understanding of business processes and ability to translate them into automation is remarkable.”</blockquote>
+                            <figcaption>Ahmed Khan, TechFlow Solutions</figcaption>
+                        </figure>
+                        <figure>
+                            <blockquote>“His communication is excellent and he always delivers on time.”</blockquote>
+                            <figcaption>Sarah Mitchell, DataSync Inc</figcaption>
+                        </figure>
+                        <figure>
+                            <blockquote>“He automated our entire data pipeline from scraping to dashboard visualization.”</blockquote>
+                            <figcaption>Rizwan Ali, AnalyticsPro</figcaption>
+                        </figure>
+                        <figure>
+                            <blockquote>“Umar built a complete invoice automation system for our company using n8n and Python.”</blockquote>
+                            <figcaption>Maria Santos, CloudBridge</figcaption>
+                        </figure>
+                    </div>
+                    <div class="quote-controls" hidden>
+                        <button type="button" aria-label="Previous testimonial"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+                        <span></span>
+                        <button type="button" aria-label="Next testimonial"><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+                    </div>
+                </details>
+            </div>
+            <dl id="skills">
+                <div><dt>Backend</dt><dd>Python, FastAPI, Django</dd></div>
+                <div><dt>Automation</dt><dd>n8n, Selenium, REST APIs</dd></div>
+                <div><dt>AI &amp; data</dt><dd>OpenAI, Pandas, PostgreSQL</dd></div>
+            </dl>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-heading">
+            <div class="section-heading">
+                <h2 id="projects-heading">Selected Projects</h2>
+                <button id="toggle-projects" type="button" aria-expanded="false" aria-controls="project-list filters" hidden>
+                    <span>View all projects</span><svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
                 </button>
             </div>
-        </div>
-    </nav>
-
-    <!-- Mobile Menu -->
-    <div class="mobile-menu" id="mobileMenu">
-        <div class="mobile-menu-content">
-            <a href="#home" class="mobile-link">Home</a>
-            <a href="#about" class="mobile-link">About</a>
-            <a href="#skills" class="mobile-link">Skills</a>
-            <a href="#projects" class="mobile-link">Projects</a>
-            <a href="#experience" class="mobile-link">Experience</a>
-            <a href="#testimonials" class="mobile-link">Testimonials</a>
-            <a href="#contact" class="mobile-link">Contact</a>
-        </div>
-    </div>
-
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-badge">
-                    <span class="badge-dot"></span>
-                    <span>Available for Projects</span>
-                </div>
-                <h1 class="hero-title">
-                    <span class="title-line">
-                        <span class="letter" style="--delay: 0">M</span><span class="letter" style="--delay: 1">u</span><span class="letter" style="--delay: 2">h</span><span class="letter" style="--delay: 3">a</span><span class="letter" style="--delay: 4">m</span><span class="letter" style="--delay: 5">m</span><span class="letter" style="--delay: 6">a</span><span class="letter" style="--delay: 7">d</span>
-                    </span>
-                    <span class="title-line title-accent">
-                        <span class="letter" style="--delay: 8">U</span><span class="letter" style="--delay: 9">m</span><span class="letter" style="--delay: 10">a</span><span class="letter" style="--delay: 11">r</span>
-                    </span>
-                </h1>
-                <div class="hero-typewriter">
-                    <span class="typewriter-label">I am a </span>
-                    <span class="typewriter-text" id="typewriter"></span>
-                    <span class="typewriter-cursor">|</span>
-                </div>
-                <p class="hero-description">
-                    I build intelligent automation systems that streamline workflows and eliminate repetitive tasks. 
-                    Specializing in Python, AI, and tools like n8n — I help businesses work smarter, not harder.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">
-                        <i class="fas fa-paper-plane"></i>
-                        <span>Contact Me</span>
-                    </a>
-                    <a href="#projects" class="btn btn-secondary">
-                        <i class="fas fa-eye"></i>
-                        <span>View Work</span>
-                    </a>
-                </div>
-                <div class="hero-socials">
-                    <span class="social-label">Connect With Me</span>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/muhammadmalikumar" target="_blank" class="social-link" title="LinkedIn">
-                            <i class="fab fa-linkedin-in"></i>
-                        </a>
-                        <a href="https://github.com/muhammadmalikumar" target="_blank" class="social-link" title="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="mailto:contact@muhammadumar.dev" class="social-link" title="Email">
-                            <i class="fas fa-envelope"></i>
-                        </a>
+            <div id="filters" role="group" aria-label="Filter projects by category" hidden>
+                <button type="button" data-filter="all" aria-pressed="true">All</button>
+                <button type="button" data-filter="ai" aria-pressed="false">AI / ML</button>
+                <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
+                <button type="button" data-filter="backend" aria-pressed="false">Backend</button>
+                <button type="button" data-filter="scraping" aria-pressed="false">Scraping</button>
+            </div>
+            <div id="project-list">
+                <article data-category="ai" data-selected>
+                    <div class="art script-art" aria-hidden="true">
+                        <svg viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <g transform="rotate(8 120 60)">
+                                <rect x="96" y="17" width="65" height="84" rx="9" fill="#2b2349"/>
+                                <path d="M110 33h19m-19 14h37m-37 12h37m-37 12h37m-37 12h24" opacity=".75"/>
+                            </g>
+                            <g transform="rotate(-8 83 68)">
+                                <rect x="49" y="43" width="72" height="52" rx="14" fill="#8260e4" stroke="#c4afff"/>
+                                <path d="M79 58v22l18-11Z" fill="#fff" stroke="#fff"/>
+                            </g>
+                            <path d="M64 17q1 10 10 11-9 1-10 11-1-10-10-11 9-1 10-11Z" fill="currentColor" stroke="none"/>
+                        </svg>
                     </div>
+                    <div class="project-copy">
+                        <h3>AI YouTube Script Generator</h3>
+                        <p>Turn a topic into a video script, five title ideas, a description and ten hashtags.</p>
+                        <p class="tech">Python · Streamlit · Groq</p>
+                        <div class="links">
+                            <a href="https://github.com/Umar-Software-House/AI-YOUTUBE-SCRIPT-GENERATOR" target="_blank" rel="noopener noreferrer">View on GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+                        </div>
+                    </div>
+                </article>
+                <article data-category="automation" data-selected>
+                    <div class="art flow-art" aria-hidden="true">
+                        <svg viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M56 60h30m39 0h5q12 0 12-14v-1q0-14 12-14h9m-38 29h5q12 0 12 14v1q0 14 12 14h9"/>
+                            <g fill="#132f37">
+                                <rect x="19" y="41" width="38" height="38" rx="10"/>
+                                <rect x="163" y="13" width="37" height="36" rx="10"/>
+                                <rect x="163" y="71" width="37" height="36" rx="10"/>
+                            </g>
+                            <rect x="84" y="38" width="43" height="44" rx="12" fill="#238476" stroke="#9cf6e2"/>
+                            <path d="m40 49-10 13h7l-1 9 10-13h-7Z" fill="currentColor"/>
+                            <path d="M99 53v14h13m-13 0 13-14" stroke="white"/>
+                            <g fill="white" stroke="none"><circle cx="99" cy="53" r="3"/><circle cx="99" cy="67" r="3"/><circle cx="112" cy="53" r="3"/><circle cx="112" cy="67" r="3"/></g>
+                            <rect x="172" y="24.5" width="19" height="13" rx="2"/><path d="m173 26 8.5 6 8.5-6m-16 63 5 5 10-11"/>
+                        </svg>
+                    </div>
+                    <div class="project-copy">
+                        <h3>Smart Workflow Automator</h3>
+                        <p>Look up new leads and send each one a personalized follow-up email.</p>
+                        <p class="tech">n8n · Python · REST APIs</p>
+                        <details>
+                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                            <p>When a lead arrives, n8n calls external APIs for extra details. The workflow uses those fields to personalize an email sequence.</p>
+                        </details>
+                    </div>
+                </article>
+                <article data-category="scraping" data-selected>
+                    <div class="art data-art" aria-hidden="true">
+                        <svg viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="40" y="17" width="140" height="86" rx="10" fill="#172747"/>
+                            <path d="M40 36h140M60 52h100M60 69h100M60 86h100" opacity=".23"/>
+                            <path d="M53 27h1m7 0h1m7 0h1" stroke-width="3"/>
+                            <path d="m59 82 25-17 17 7 26-22 15 8 19-13v42H59Z" fill="#578ee5" fill-opacity=".28" stroke="none"/>
+                            <path d="m59 82 25-17 17 7 26-22 15 8 19-13" stroke-width="2.8"/>
+                            <circle cx="161" cy="45" r="4" fill="#d7eaff"/>
+                        </svg>
+                    </div>
+                    <div class="project-copy">
+                        <h3>Real-Time Market Data Scraper</h3>
+                        <p>Collect live market data and explore changes in an interactive dashboard.</p>
+                        <p class="tech">Selenium · Pandas · Streamlit</p>
+                        <details>
+                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                            <p>Selenium loads the pages and BeautifulSoup extracts the data. Pandas prepares it for charts in Streamlit.</p>
+                        </details>
+                    </div>
+                </article>
+                <article data-category="automation">
+                    <div class="project-copy">
+                        <h3>Invoice Processing Automator</h3>
+                        <p>Extract PDF invoice data, check each entry and update a spreadsheet.</p>
+                        <p class="tech">Python · n8n · OCR</p>
+                        <details>
+                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                            <p>Optical character recognition reads invoice fields. The workflow validates them, records them in Google Sheets and sends a notification.</p>
+                        </details>
+                    </div>
+                </article>
+                <article data-category="ai">
+                    <div class="project-copy">
+                        <h3>AI Customer Support Bot</h3>
+                        <p>Answer routine customer questions and send complex cases to a person.</p>
+                        <p class="tech">Python · OpenAI · FastAPI</p>
+                        <details>
+                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                            <p>The Python backend connects customer messages to OpenAI through FastAPI and handles escalation when a request needs human attention.</p>
+                        </details>
+                    </div>
+                </article>
+                <article data-category="backend">
+                    <div class="project-copy">
+                        <h3>Automated Reporting Dashboard</h3>
+                        <p>Monitor incoming data and email scheduled reports to stakeholders.</p>
+                        <p class="tech">Django · PostgreSQL · Celery</p>
+                        <details>
+                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                            <p>Django presents the collected data in charts. Celery schedules PDF generation and delivery by email.</p>
+                        </details>
+                    </div>
+                </article>
+                <article data-category="ai">
+                    <div class="project-copy">
+                        <h3>Predictive Sales Analytics</h3>
+                        <p>Use past sales records to forecast trends and explore the results.</p>
+                        <p class="tech">Python · scikit-learn · Streamlit</p>
+                        <details>
+                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
+                            <p>A model learns patterns in historical sales. A Streamlit dashboard displays its predictions for review.</p>
+                        </details>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-heading">
+            <div>
+                <h2 id="contact-heading">Contact</h2>
+                <p>Have a task you’d like to automate? Tell me how you do it today.</p>
+            </div>
+            <div class="contact-links">
+                <a class="email" href="mailto:umarnaeemgull@gmail.com">umarnaeemgull@gmail.com <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+                <div class="links">
+                    <a href="tel:+923427218315">+92 342 7218315</a>
+                    <a href="https://wa.me/923427218315" target="_blank" rel="noopener noreferrer">WhatsApp <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+                    <a href="https://www.linkedin.com/in/muhammadmalikumar" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+                    <a href="https://github.com/Umar-Software-House" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
                 </div>
             </div>
-            <div class="hero-visual">
-                <div class="profile-wrapper">
-                    <div class="profile-ring"></div>
-                    <div class="profile-ring ring-2"></div>
-                    <div class="profile-image-container">
-                        <img src="Profile.png" alt="Muhammad Umar" class="profile-image">
-                    </div>
-                    <div class="floating-badge badge-1">
-                        <i class="fab fa-python"></i>
-                        <span>Python</span>
-                    </div>
-                    <div class="floating-badge badge-2">
-                        <i class="fas fa-robot"></i>
-                        <span>AI</span>
-                    </div>
-                    <div class="floating-badge badge-3">
-                        <i class="fas fa-cogs"></i>
-                        <span>Automation</span>
-                    </div>
-                    <div class="floating-badge badge-4">
-                        <i class="fas fa-project-diagram"></i>
-                        <span>n8n</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <!-- Stats Bar -->
-        <div class="stats-bar">
-            <div class="stat-item" data-count="20">
-                <span class="stat-number">0+</span>
-                <span class="stat-label">Projects Completed</span>
-            </div>
-            <div class="stat-item" data-count="95">
-                <span class="stat-number">0%</span>
-                <span class="stat-label">Client Satisfaction</span>
-            </div>
-            <div class="stat-item" data-count="15">
-                <span class="stat-number">0+</span>
-                <span class="stat-label">Technologies Mastered</span>
-            </div>
-            <div class="stat-item" data-count="2">
-                <span class="stat-number">0+</span>
-                <span class="stat-label">Years Experience</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section about-section" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-user"></i> About Me</span>
-                <h2 class="section-title">Explore My <span class="gradient-text">Portfolio</span></h2>
-                <p class="section-subtitle">Get to know me, my expertise, and how I can help your business</p>
-            </div>
-            <div class="about-grid">
-                <div class="about-card" data-aos="fade-up">
-                    <div class="about-card-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3>Education</h3>
-                    <p>Strong foundation in Computer Science & Python development with continuous learning in AI and automation technologies.</p>
-                    <div class="about-card-decoration"></div>
-                </div>
-                <div class="about-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="about-card-icon">
-                        <i class="fas fa-certificate"></i>
-                    </div>
-                    <h3>Certifications</h3>
-                    <p>Certified in Python, AI/ML, Automation, and workflow orchestration platforms including n8n and related tools.</p>
-                    <div class="about-card-decoration"></div>
-                </div>
-                <div class="about-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="about-card-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Skills</h3>
-                    <p>Expert in Python, AI/ML, n8n, workflow automation, API integrations, and building intelligent automation systems.</p>
-                    <div class="about-card-decoration"></div>
-                </div>
-                <div class="about-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="about-card-icon">
-                        <i class="fas fa-briefcase"></i>
-                    </div>
-                    <h3>Experience</h3>
-                    <p>Professional experience building automation solutions for businesses, reducing manual work by up to 80%.</p>
-                    <div class="about-card-decoration"></div>
-                </div>
-            </div>
-            <!-- About Me Text -->
-            <div class="about-text-section">
-                <div class="about-text-content">
-                    <h3>Problem Solver & Automation Architect</h3>
-                    <p>I don't waste energy on noise, distractions, or anything that doesn't add value. My focus is on building systems that work — intelligently, efficiently, and reliably.</p>
-                    <p>As a Python AI & Automation Engineer, I specialize in creating intelligent workflows that automate repetitive business processes. From AI-powered bots to complex n8n automations, I transform manual operations into streamlined, autonomous systems.</p>
-                    <div class="about-highlights">
-                        <div class="highlight-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Workflow Automation with n8n</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>AI & Machine Learning Solutions</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Python Backend Development</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>API Integration & Automation</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Business Process Optimization</span>
-                        </div>
-                        <div class="highlight-item">
-                            <i class="fas fa-check-circle"></i>
-                            <span>Data Pipeline Engineering</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section skills-section" id="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-laptop-code"></i> My Skill Set</span>
-                <h2 class="section-title">Technical <span class="gradient-text">Expertise</span></h2>
-                <p class="section-subtitle">Comprehensive overview of technical expertise developed through years of professional experience</p>
-            </div>
-
-            <!-- Soft Skills -->
-            <div class="skills-category">
-                <h3 class="skills-category-title">Soft Skills</h3>
-                <div class="soft-skills-grid">
-                    <div class="soft-skill-card">
-                        <div class="soft-skill-icon"><i class="fas fa-puzzle-piece"></i></div>
-                        <div class="soft-skill-info">
-                            <h4>Problem Solving</h4>
-                            <p>I don't panic — I debug, rethink, and resolve</p>
-                            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
-                        </div>
-                        <span class="skill-percent">95%</span>
-                    </div>
-                    <div class="soft-skill-card">
-                        <div class="soft-skill-icon"><i class="fas fa-users"></i></div>
-                        <div class="soft-skill-info">
-                            <h4>Leadership</h4>
-                            <p>I lead by example — showing initiative and responsibility</p>
-                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-                        </div>
-                        <span class="skill-percent">88%</span>
-                    </div>
-                    <div class="soft-skill-card">
-                        <div class="soft-skill-icon"><i class="fas fa-comments"></i></div>
-                        <div class="soft-skill-info">
-                            <h4>Communication</h4>
-                            <p>Clear code, clearer conversations — great ideas deserve to be heard</p>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                        </div>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="soft-skill-card">
-                        <div class="soft-skill-icon"><i class="fas fa-lightbulb"></i></div>
-                        <div class="soft-skill-info">
-                            <h4>Creative Thinking</h4>
-                            <p>Finding innovative solutions to complex automation challenges</p>
-                            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
-                        </div>
-                        <span class="skill-percent">92%</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Technical Skills -->
-            <div class="skills-category">
-                <h3 class="skills-category-title">Technical Skills</h3>
-                <div class="tech-skills-grid">
-                    <div class="tech-skill-group">
-                        <h4><i class="fab fa-python"></i> Python & AI</h4>
-                        <div class="tech-skill-item">
-                            <span>Python</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
-                            <span class="skill-percent">95%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Machine Learning</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>OpenAI / LLMs</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>FastAPI</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                    </div>
-                    <div class="tech-skill-group">
-                        <h4><i class="fas fa-cogs"></i> Automation</h4>
-                        <div class="tech-skill-item">
-                            <span>n8n</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
-                            <span class="skill-percent">95%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Zapier</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Selenium</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-                            <span class="skill-percent">88%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Make (Integromat)</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-                            <span class="skill-percent">80%</span>
-                        </div>
-                    </div>
-                    <div class="tech-skill-group">
-                        <h4><i class="fas fa-server"></i> Backend & DevOps</h4>
-                        <div class="tech-skill-item">
-                            <span>Django</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-                            <span class="skill-percent">88%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Docker</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
-                            <span class="skill-percent">80%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>REST APIs</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
-                            <span class="skill-percent">92%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>PostgreSQL</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
-                            <span class="skill-percent">82%</span>
-                        </div>
-                    </div>
-                    <div class="tech-skill-group">
-                        <h4><i class="fas fa-database"></i> Data & Analytics</h4>
-                        <div class="tech-skill-item">
-                            <span>Pandas / NumPy</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
-                            <span class="skill-percent">90%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Data Visualization</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
-                            <span class="skill-percent">85%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Web Scraping</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
-                            <span class="skill-percent">92%</span>
-                        </div>
-                        <div class="tech-skill-item">
-                            <span>Streamlit</span>
-                            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
-                            <span class="skill-percent">88%</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Technologies Marquee -->
-            <div class="skills-category">
-                <h3 class="skills-category-title">Technologies I Work With</h3>
-                <div class="tech-marquee">
-                    <div class="marquee-track">
-                        <div class="tech-tag"><i class="fab fa-python"></i> Python</div>
-                        <div class="tech-tag"><i class="fas fa-robot"></i> AI / ML</div>
-                        <div class="tech-tag"><i class="fas fa-project-diagram"></i> n8n</div>
-                        <div class="tech-tag"><i class="fas fa-bolt"></i> FastAPI</div>
-                        <div class="tech-tag"><i class="fab fa-docker"></i> Docker</div>
-                        <div class="tech-tag"><i class="fas fa-database"></i> PostgreSQL</div>
-                        <div class="tech-tag"><i class="fas fa-cog"></i> Django</div>
-                        <div class="tech-tag"><i class="fas fa-brain"></i> OpenAI</div>
-                        <div class="tech-tag"><i class="fas fa-spider"></i> Selenium</div>
-                        <div class="tech-tag"><i class="fas fa-chart-bar"></i> Streamlit</div>
-                        <div class="tech-tag"><i class="fas fa-exchange-alt"></i> Zapier</div>
-                        <div class="tech-tag"><i class="fas fa-cloud"></i> AWS</div>
-                        <div class="tech-tag"><i class="fas fa-code"></i> REST APIs</div>
-                        <div class="tech-tag"><i class="fas fa-table"></i> Pandas</div>
-                        <div class="tech-tag"><i class="fab fa-git-alt"></i> Git</div>
-                        <div class="tech-tag"><i class="fas fa-flask-vial"></i> Flask</div>
-                        <!-- Duplicate for seamless loop -->
-                        <div class="tech-tag"><i class="fab fa-python"></i> Python</div>
-                        <div class="tech-tag"><i class="fas fa-robot"></i> AI / ML</div>
-                        <div class="tech-tag"><i class="fas fa-project-diagram"></i> n8n</div>
-                        <div class="tech-tag"><i class="fas fa-bolt"></i> FastAPI</div>
-                        <div class="tech-tag"><i class="fab fa-docker"></i> Docker</div>
-                        <div class="tech-tag"><i class="fas fa-database"></i> PostgreSQL</div>
-                        <div class="tech-tag"><i class="fas fa-cog"></i> Django</div>
-                        <div class="tech-tag"><i class="fas fa-brain"></i> OpenAI</div>
-                        <div class="tech-tag"><i class="fas fa-spider"></i> Selenium</div>
-                        <div class="tech-tag"><i class="fas fa-chart-bar"></i> Streamlit</div>
-                        <div class="tech-tag"><i class="fas fa-exchange-alt"></i> Zapier</div>
-                        <div class="tech-tag"><i class="fas fa-cloud"></i> AWS</div>
-                        <div class="tech-tag"><i class="fas fa-code"></i> REST APIs</div>
-                        <div class="tech-tag"><i class="fas fa-table"></i> Pandas</div>
-                        <div class="tech-tag"><i class="fab fa-git-alt"></i> Git</div>
-                        <div class="tech-tag"><i class="fas fa-flask-vial"></i> Flask</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section projects-section" id="projects">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-folder-open"></i> My Projects</span>
-                <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
-                <p class="section-subtitle">A showcase of my latest automation and AI projects across various technologies</p>
-            </div>
-
-            <!-- Project Filter -->
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="automation">Automation</button>
-                <button class="filter-btn" data-filter="ai">AI / ML</button>
-                <button class="filter-btn" data-filter="backend">Backend</button>
-                <button class="filter-btn" data-filter="scraping">Scraping</button>
-            </div>
-
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card" data-category="automation">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-project-diagram"></i></div>
-                        <span class="project-badge">Featured</span>
-                    </div>
-                    <h3 class="project-title">Smart Workflow Automator</h3>
-                    <p class="project-description">Built an end-to-end n8n automation system that processes incoming leads, enriches data via APIs, and triggers personalized email sequences — reducing manual work by 80%.</p>
-                    <div class="project-tags">
-                        <span>n8n</span>
-                        <span>Python</span>
-                        <span>API</span>
-                        <span>Email Automation</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card" data-category="ai">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-brain"></i></div>
-                        <span class="project-badge">AI</span>
-                    </div>
-                    <h3 class="project-title">AI Customer Support Bot</h3>
-                    <p class="project-description">Developed an intelligent AI chatbot using OpenAI GPT APIs and Python that handles customer queries, escalates complex issues, and learns from conversations to improve over time.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>OpenAI</span>
-                        <span>FastAPI</span>
-                        <span>NLP</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card" data-category="automation">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-file-invoice"></i></div>
-                        <span class="project-badge">Automation</span>
-                    </div>
-                    <h3 class="project-title">Invoice Processing Automator</h3>
-                    <p class="project-description">Created an automated invoice processing pipeline using Python and n8n that extracts data from PDFs, validates entries, updates spreadsheets, and sends notifications automatically.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>n8n</span>
-                        <span>OCR</span>
-                        <span>Google Sheets</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card" data-category="scraping">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-spider"></i></div>
-                        <span class="project-badge">Scraping</span>
-                    </div>
-                    <h3 class="project-title">Real-Time Market Data Scraper</h3>
-                    <p class="project-description">Engineered a high-performance web scraper using Selenium and BeautifulSoup that collects real-time market data, processes it with Pandas, and generates interactive dashboards.</p>
-                    <div class="project-tags">
-                        <span>Selenium</span>
-                        <span>BeautifulSoup</span>
-                        <span>Pandas</span>
-                        <span>Streamlit</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
-                    </div>
-                </div>
-
-                <!-- Project 5 -->
-                <div class="project-card" data-category="backend">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-server"></i></div>
-                        <span class="project-badge">Backend</span>
-                    </div>
-                    <h3 class="project-title">Automated Reporting Dashboard</h3>
-                    <p class="project-description">Built a Django-based reporting system with automated data collection, real-time analytics dashboards, and scheduled PDF report generation sent via email to stakeholders.</p>
-                    <div class="project-tags">
-                        <span>Django</span>
-                        <span>PostgreSQL</span>
-                        <span>Celery</span>
-                        <span>Charts.js</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
-                    </div>
-                </div>
-
-                <!-- Project 6 -->
-                <div class="project-card" data-category="ai">
-                    <div class="project-card-header">
-                        <div class="project-icon"><i class="fas fa-chart-line"></i></div>
-                        <span class="project-badge">AI</span>
-                    </div>
-                    <h3 class="project-title">Predictive Sales Analytics</h3>
-                    <p class="project-description">Developed a machine learning model that predicts sales trends using historical data, integrated with a Streamlit dashboard for real-time visualization and business decision support.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Scikit-Learn</span>
-                        <span>Streamlit</span>
-                        <span>ML</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> View Details</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section experience-section" id="experience">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-briefcase"></i> Professional Experience</span>
-                <h2 class="section-title">My <span class="gradient-text">Journey</span></h2>
-                <p class="section-subtitle">A journey through my professional career highlighting key roles and achievements</p>
-            </div>
-
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">2024 - Present</span>
-                            <span class="timeline-company">Freelance</span>
-                        </div>
-                        <h3>Python AI & Automation Engineer</h3>
-                        <p>Building intelligent automation systems for clients worldwide. Specializing in n8n workflows, AI-powered bots, data pipelines, and business process automation. Delivering high-quality solutions with quick turnaround.</p>
-                        <div class="timeline-tags">
-                            <span>Python</span>
-                            <span>AI</span>
-                            <span>n8n</span>
-                            <span>Automation</span>
-                            <span>FastAPI</span>
-                            <span>Web Scraping</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">2023 - 2024</span>
-                            <span class="timeline-company">Upwork / Fiverr</span>
-                        </div>
-                        <h3>Python Developer & Automation Specialist</h3>
-                        <p>Delivered automation projects on freelancing platforms, earning top ratings for quality work. Created custom scripts, API integrations, and workflow automations for diverse clients across industries.</p>
-                        <div class="timeline-tags">
-                            <span>Django</span>
-                            <span>Selenium</span>
-                            <span>Data Analysis</span>
-                            <span>API Development</span>
-                            <span>Streamlit</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <span class="timeline-date">2022 - 2023</span>
-                            <span class="timeline-company">Self-Learning</span>
-                        </div>
-                        <h3>Python & AI Foundations</h3>
-                        <p>Intensive self-learning journey mastering Python, data science, machine learning fundamentals, and automation tools. Built personal projects to solidify skills and develop a strong technical foundation.</p>
-                        <div class="timeline-tags">
-                            <span>Python</span>
-                            <span>Machine Learning</span>
-                            <span>Data Science</span>
-                            <span>Algorithms</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Testimonials Section -->
-    <section class="section testimonials-section" id="testimonials">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-quote-left"></i> Client Testimonials</span>
-                <h2 class="section-title">What Clients <span class="gradient-text">Say</span></h2>
-                <p class="section-subtitle">Hear what my clients have to say about their experiences working with me</p>
-            </div>
-
-            <div class="testimonials-slider" id="testimonialSlider">
-                <div class="testimonial-track">
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            <span>5.0</span>
-                        </div>
-                        <p class="testimonial-text">"Muhammad Umar delivered exceptional automation work. He built a complete n8n workflow that saved our team 20+ hours per week. His understanding of business processes and ability to translate them into automation is remarkable. Highly recommended!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">A</div>
-                            <div class="author-info">
-                                <h4>Ahmed Khan</h4>
-                                <span>CEO, TechFlow Solutions</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            <span>5.0</span>
-                        </div>
-                        <p class="testimonial-text">"Umar is an incredibly talented Python developer. He built an AI chatbot for our customer service that handles 70% of queries automatically. His communication is excellent and he always delivers on time. Will definitely work with him again!"</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">S</div>
-                            <div class="author-info">
-                                <h4>Sarah Mitchell</h4>
-                                <span>Product Manager, DataSync Inc</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            <span>5.0</span>
-                        </div>
-                        <p class="testimonial-text">"Working with Muhammad Umar was a fantastic experience. He automated our entire data pipeline from scraping to dashboard visualization. The system runs flawlessly 24/7 with zero manual intervention. His expertise in Python and automation is top-notch."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">R</div>
-                            <div class="author-info">
-                                <h4>Rizwan Ali</h4>
-                                <span>Data Lead, AnalyticsPro</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="testimonial-card">
-                        <div class="testimonial-stars">
-                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
-                            <span>5.0</span>
-                        </div>
-                        <p class="testimonial-text">"Umar built a complete invoice automation system for our company using n8n and Python. What used to take 3 people a full day now runs automatically in minutes. He's professional, fast, and truly understands automation at a deep level."</p>
-                        <div class="testimonial-author">
-                            <div class="author-avatar">M</div>
-                            <div class="author-info">
-                                <h4>Maria Santos</h4>
-                                <span>Operations Director, CloudBridge</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-controls">
-                    <button class="testimonial-btn prev" id="prevTestimonial"><i class="fas fa-chevron-left"></i></button>
-                    <div class="testimonial-dots" id="testimonialDots"></div>
-                    <button class="testimonial-btn next" id="nextTestimonial"><i class="fas fa-chevron-right"></i></button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="section contact-section" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag"><i class="fas fa-envelope"></i> Get In Touch</span>
-                <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
-                <p class="section-subtitle">Have a project in mind? Let's work together to bring your ideas to life</p>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-form-container">
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your Full Name" required>
-                            <span class="form-icon"><i class="fas fa-user"></i></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
-                            <span class="form-icon"><i class="fas fa-envelope"></i></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="subject" placeholder="Project Discussion">
-                            <span class="form-icon"><i class="fas fa-tag"></i></span>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-                            <span class="form-icon textarea-icon"><i class="fas fa-comment-dots"></i></span>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-full">
-                            <i class="fas fa-paper-plane"></i>
-                            <span>Send Message</span>
-                        </button>
-                    </form>
-                </div>
-
-                <div class="contact-info-container">
-                    <div class="contact-info-card">
-                        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-                        <div class="info-content">
-                            <h4>Location</h4>
-                            <p>Pakistan</p>
-                        </div>
-                    </div>
-                    <div class="contact-info-card">
-                        <div class="info-icon"><i class="fas fa-envelope"></i></div>
-                        <div class="info-content">
-                            <h4>Email</h4>
-                            <p>umar.automation.dev@gmail.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-info-card">
-                        <div class="info-icon"><i class="fab fa-linkedin-in"></i></div>
-                        <div class="info-content">
-                            <h4>LinkedIn</h4>
-                            <a href="https://www.linkedin.com/in/muhammadmalikumar" target="_blank">linkedin.com/in/muhammadmalikumar</a>
-                        </div>
-                    </div>
-
-                    <div class="contact-social-section">
-                        <h4>Connect With Me</h4>
-                        <div class="contact-socials">
-                            <a href="https://www.linkedin.com/in/muhammadmalikumar" target="_blank" class="contact-social-link">
-                                <i class="fab fa-linkedin-in"></i>
-                            </a>
-                            <a href="https://github.com/muhammadmalikumar" target="_blank" class="contact-social-link">
-                                <i class="fab fa-github"></i>
-                            </a>
-                            <a href="mailto:umar.automation.dev@gmail.com" class="contact-social-link">
-                                <i class="fas fa-envelope"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <a href="#home" class="footer-logo">
-                        <span class="logo-bracket">&lt;</span>MU<span class="logo-slash">/</span><span class="logo-bracket">&gt;</span>
-                    </a>
-                    <p>Crafting intelligent automation with code and creativity.</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-socials">
-                    <a href="https://www.linkedin.com/in/muhammadmalikumar" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                    <a href="https://github.com/muhammadmalikumar" target="_blank"><i class="fab fa-github"></i></a>
-                    <a href="mailto:umar.automation.dev@gmail.com"><i class="fas fa-envelope"></i></a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 Muhammad Umar. All rights reserved.</p>
-            </div>
-        </div>
+        </section>
+    </main>
+    <footer class="wrap">
+        <span>© 2026 Muhammad Umar Malik</span>
+        <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </footer>
-
-    <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop" title="Back to Top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- Loading Screen -->
-    <div class="loading-screen" id="loadingScreen">
-        <div class="loader">
-            <span class="loader-bracket">&lt;</span>
-            <span class="loader-text">MU</span>
-            <span class="loader-slash">/</span>
-            <span class="loader-bracket">&gt;</span>
-        </div>
-    </div>
-
-    <script src="script.js"></script>
 </body>
 </html>
