@@ -4,13 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#0a0a0f">
-    <title>Muhammad Umar Malik | Python, AI &amp; Automation Engineer</title>
-    <meta name="description" content="Muhammad Umar Malik is a freelance Python, AI and automation engineer in Pakistan. Explore his projects in workflow automation, data collection and AI tools.">
+    <title>Muhammad Umar | Python, AI &amp; Automation Engineer</title>
+    <meta name="description" content="Muhammad Umar is a freelance Python, AI and automation engineer in Pakistan. Explore his technical skills, workflow automations and AI projects.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap">
-    <link rel="stylesheet" href="style.css?v=653f2ea377">
-    <script defer src="script.js?v=ba7565ea5c"></script>
+    <link rel="stylesheet" href="style.css?v=2e9df0d56b">
+    <script defer src="script.js?v=6f8fb8dfa4"></script>
 </head>
 <body id="home">
     <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -34,9 +34,10 @@
     <a class="skip" href="#main">Skip to content</a>
     <header>
         <div class="wrap header-inner">
-            <a class="logo" href="#home" aria-label="Muhammad Umar Malik home">&lt;<span>MU</span>/&gt;</a>
+            <a class="logo" href="#home" aria-label="Muhammad Umar home">&lt;<span>MU</span>/&gt;</a>
             <nav aria-label="Main">
                 <a href="#about">About</a>
+                <a href="/skills/">Skills</a>
                 <a href="#projects">Projects</a>
                 <a href="#contact">Contact</a>
             </nav>
@@ -53,23 +54,26 @@
                     <span>Available for projects</span>
                     <span><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Pakistan</span>
                 </p>
-                <h1>Muhammad <span>Umar</span> Malik</h1>
+                <h1>Muhammad <span>Umar</span></h1>
                 <p class="role">Python, AI &amp; Automation Engineer</p>
-                <p class="intro-text">I build tools that take repetitive tasks off your hands, from tracking new leads to turning raw data into reports.</p>
+                <p class="intro-text">I build tools that automate routine work, from drafting video scripts to following up with new leads.</p>
                 <div class="actions">
                     <a class="button primary" href="#projects">View projects <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
                     <a class="button" href="#contact"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Get in touch</a>
                 </div>
             </div>
             <div class="portrait">
-                <img src="Profile.png" width="663" height="848" alt="Muhammad Umar Malik" fetchpriority="high">
+                <img src="/muhammad-umar.webp" width="840" height="840" alt="Muhammad Umar" fetchpriority="high">
             </div>
         </div>
 
         <section id="about" aria-labelledby="about-heading">
-            <div id="experience">
+            <div>
                 <h2 id="about-heading">About</h2>
-                <p>I started learning Python in 2022 and began freelancing the following year. Today I connect business apps, build APIs and turn manual processes into automated workflows.</p>
+                <p>I started learning Python in 2022 and began freelancing a year later. I now build APIs and connect the apps businesses use every day.</p>
+            </div>
+            <div class="about-links">
+                <a id="skills" href="/skills/"><span id="experience">Skills &amp; experience</span> <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
                 <details id="testimonials">
                     <summary>Client feedback <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
                     <div class="quotes" aria-live="polite">
@@ -97,11 +101,6 @@
                     </div>
                 </details>
             </div>
-            <dl id="skills">
-                <div><dt>Backend</dt><dd>Python, FastAPI, Django</dd></div>
-                <div><dt>Automation</dt><dd>n8n, Selenium, REST APIs</dd></div>
-                <div><dt>AI &amp; data</dt><dd>OpenAI, Pandas, PostgreSQL</dd></div>
-            </dl>
         </section>
 
         <section id="projects" aria-labelledby="projects-heading">
@@ -116,7 +115,6 @@
                 <button type="button" data-filter="ai" aria-pressed="false">AI / ML</button>
                 <button type="button" data-filter="automation" aria-pressed="false">Automation</button>
                 <button type="button" data-filter="backend" aria-pressed="false">Backend</button>
-                <button type="button" data-filter="scraping" aria-pressed="false">Scraping</button>
             </div>
             <div id="project-list">
                 <article data-category="ai" data-selected>
@@ -165,27 +163,6 @@
                         <details>
                             <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
                             <p>When a lead arrives, n8n calls external APIs for extra details. The workflow uses those fields to personalize an email sequence.</p>
-                        </details>
-                    </div>
-                </article>
-                <article data-category="scraping" data-selected>
-                    <div class="art data-art" aria-hidden="true">
-                        <svg viewBox="0 0 220 120" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="40" y="17" width="140" height="86" rx="10" fill="#172747"/>
-                            <path d="M40 36h140M60 52h100M60 69h100M60 86h100" opacity=".23"/>
-                            <path d="M53 27h1m7 0h1m7 0h1" stroke-width="3"/>
-                            <path d="m59 82 25-17 17 7 26-22 15 8 19-13v42H59Z" fill="#578ee5" fill-opacity=".28" stroke="none"/>
-                            <path d="m59 82 25-17 17 7 26-22 15 8 19-13" stroke-width="2.8"/>
-                            <circle cx="161" cy="45" r="4" fill="#d7eaff"/>
-                        </svg>
-                    </div>
-                    <div class="project-copy">
-                        <h3>Real-Time Market Data Scraper</h3>
-                        <p>Collect live market data and explore changes in an interactive dashboard.</p>
-                        <p class="tech">Selenium · Pandas · Streamlit</p>
-                        <details>
-                            <summary>How it works <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></summary>
-                            <p>Selenium loads the pages and BeautifulSoup extracts the data. Pandas prepares it for charts in Streamlit.</p>
                         </details>
                     </div>
                 </article>
@@ -253,7 +230,7 @@
         </section>
     </main>
     <footer class="wrap">
-        <span>© 2026 Muhammad Umar Malik</span>
+        <span>© 2026 Muhammad Umar</span>
         <a href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
     </footer>
 </body>

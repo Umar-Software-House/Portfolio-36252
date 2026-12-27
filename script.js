@@ -46,6 +46,11 @@ changeQuote(0);
 controls.hidden = false;
 
 function followSectionLink() {
+    // Old bookmarks point to sections that now live on the skills page.
+    if (location.hash === '#skills' || location.hash === '#experience') {
+        location.replace('/skills/' + location.hash);
+        return;
+    }
     if (location.hash === '#testimonials') feedback.open = true;
     const target = document.getElementById(location.hash.slice(1));
     for (const link of document.querySelectorAll('nav a')) {
